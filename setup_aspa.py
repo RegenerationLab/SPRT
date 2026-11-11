@@ -475,7 +475,10 @@ def unlisted_files_with_placeholders(listed):
         dirs[:] = [d for d in dirs if d not in (".git", "__pycache__")]
         for name in names:
             rel = os.path.relpath(os.path.join(root, name), REPO).replace(os.sep, "/")
-            if rel in listed or rel == os.path.basename(__file__):
+            # STATE_FILE is this helper's own record of what it wrote. It names the
+            # placeholders it replaced, so it would otherwise be reported as a script
+            # with placeholders left in it, which confuses a first-time user.
+            if rel in listed or rel in (os.path.basename(__file__), STATE_FILE):
                 continue
             if os.path.splitext(name)[1].lower() not in (".py", ".yaml", ".yml", ".ini", ".json",
                                                          ".bat", ".ps1", ".sh", ".ino"):
