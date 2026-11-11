@@ -708,7 +708,6 @@ video.
 ## Known limitations
 
 - Windows only. The batch code splits folder names on the backslash.
-- No license file is included yet (see "About this repository").
 - The model can be used for analysis but cannot be retrained from this
   repository alone: labeled frames and training data are not included.
 - The batch run needs the `folders` line edited by hand first (stage 8).
@@ -745,8 +744,21 @@ video.
 - The setup helper (`setup_aspa.py`) and the two template spreadsheets
   (`Summaries\summary_X.xlsx`, `Human observed\Others\Test Type Date Ranges.xlsx`)
   were added for this release. They produced none of the published data.
-- No license file is included yet. Until one is added, default copyright
-  applies.
+
+## License
+
+This repository is open source, under two licenses:
+
+- **The code** (everything in `App`, `reach_analysis`, `dlc_runner`,
+  `video_cropper`, `conveyor_arduino`, and `setup_aspa.py`) is under the MIT
+  License. See `LICENSE`. You may use, change and share it, including
+  commercially, as long as the copyright notice stays with it.
+- **Everything else** (the build guide, 3D model files, parts list and
+  diagrams in `build`, the trained model in `dlc_model`, the recording
+  setup in `obs`, the example data, the templates and the documentation) is
+  under the Creative Commons Attribution 4.0 International license
+  (CC BY 4.0). See `LICENSE-CC-BY-4.0.txt`. You may use, change and share
+  it as long as you give credit (see "How to cite").
 
 ## How to cite
 
