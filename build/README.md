@@ -65,9 +65,9 @@ The assembled box is 3 1/2 in wide, 6 1/2 in deep and 8 1/2 in high
   chamber face of the divider.
 - **Top** lies on the front and side panels, flush with the front. It
   covers only the front 2 1/4 in; the rest of the top is open.
-- A small cube of plastic, cut by hand to about 4.6 x 6.35 x 6.35 mm, is
-  pushed into the foot of the slit so that the slit starts at the level of
-  the chamber floor.
+- Optional: a small cube of plastic, cut by hand to about
+  4.6 x 6.35 x 6.35 mm, can be pushed into the foot of the slit so that the
+  slit starts at the level of the chamber floor.
 
 These sizes come from `3d_modelsusion360\Box Model v17.f3d`, which shows
 the assembled box. The words engraved on the panels in that model (SIDE,
