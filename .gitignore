@@ -1,0 +1,45 @@
+__pycache__/
+*.pyc
+App/build/
+App/dist/
+*.spec
+
+# outputs
+*.xlsx
+swipe_analysis.*
+log_*.txt
+pellet_loc.txt
+Summaries/*
+Data/*
+Human observed/*
+
+# videos and DeepLabCut per-video output
+*.mp4
+*.mkv
+*.avi
+*.h5
+*.pickle
+*DLC_resnet50_*.csv
+video_cropper/Multi-Animal/
+video_cropper/Single_Animal/
+
+# The files the GUI needs to start from a fresh clone ARE tracked: the two
+# template spreadsheets (fictitious rows) and the one example video with its
+# DeepLabCut csv. Everything else in these three folders stays ignored, so
+# your own videos and result tables are never committed by accident.
+# (These lines must stay below the patterns above: the last match wins.)
+!Summaries/summary_X.xlsx
+!Human observed/Others/
+Human observed/Others/*
+!Human observed/Others/Test Type Date Ranges.xlsx
+!Data/20220217_D03_P2.mp4
+!Data/20220217_D03_P2DLC_resnet50_MSA - V1Mar3shuffle1_1030000.csv
+
+.vscode/
+.ipynb_checkpoints/
+
+# written by setup_aspa.py: your own folder settings (personal paths)
+aspa_setup.json
+
+# the device build materials are tracked, including the parts list
+!build/Parts_List.xlsx

@@ -1,0 +1,67 @@
+# =============================================================================
+# 1. THE APP (App/) and the video cropper (video_cropper/crop.py)
+#    Install with:   python -m pip install -r requirements.txt
+#
+# No versions were recorded for the original work. The tests for this
+# repository used Python 3.10 with PyQt5, qtpy 2.4.3, pandas 2.3.3,
+# matplotlib 3.10.8, numpy 1.26.4 and OpenCV 4.13.
+# PyQt5 and xlsxwriter are not imported by name: PyQt5 is the binding behind
+# qtpy / the Qt5 matplotlib back end, xlsxwriter is the pandas Excel engine used.
+# ffmpeg-python is here because crop.py has "import ffmpeg" (it only calls the
+# ffmpeg PROGRAM, but the import needs a module of that name).
+# =============================================================================
+numpy
+pandas
+opencv-python
+matplotlib
+scipy
+scikit-learn
+qtpy
+PyQt5
+openpyxl
+xlsxwriter
+tqdm
+pyparsing
+ffmpeg-python
+
+# =============================================================================
+# Everything below is commented out on purpose: it belongs in OTHER
+# environments (see README.md, "Before you start"). Lines starting with # are
+# not installed by the command above.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 2. PELLET SCORING (reach_analysis/1.py and 2.py) - its own environment
+#    Install with:
+#      python -m pip install "numpy<1.24" opencv-python scikit-video pandas tqdm openpyxl
+#
+#    numpy must be older than 1.24: scikit-video uses np.float and np.int,
+#    which newer numpy removed.
+# -----------------------------------------------------------------------------
+# numpy<1.24
+# opencv-python
+# scikit-video
+# pandas
+# tqdm
+# openpyxl
+
+# -----------------------------------------------------------------------------
+# 3. POSE ESTIMATION (dlc_runner/) - the DeepLabCut environment, Python 3.8
+#    Install DeepLabCut by its own instructions:
+#      https://deeplabcut.github.io/DeepLabCut/docs/installation.html
+#    "schedule" is needed only by the daily runner dlc_runner/MSA.py.
+# -----------------------------------------------------------------------------
+# deeplabcut==2.2.0.3
+# schedule
+
+# -----------------------------------------------------------------------------
+# 4. DAILY CROPPER (video_cropper/modified_crop.py) - in the App's environment
+#      python -m pip install schedule
+# -----------------------------------------------------------------------------
+# schedule
+
+# -----------------------------------------------------------------------------
+# NOT PYTHON PACKAGES: the programs ffmpeg and ffprobe must be installed
+# separately and be on the PATH (crop.py, modified_crop.py, reach_analysis).
+# Check with:   ffmpeg -version   and   ffprobe -version
+# -----------------------------------------------------------------------------
