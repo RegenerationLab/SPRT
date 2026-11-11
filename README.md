@@ -129,7 +129,8 @@ own installation and its own environment. Follow its official instructions:
 <https://deeplabcut.github.io/DeepLabCut/docs/installation.html>.
 
 The network in `dlc_model\` was trained and run with **DeepLabCut 2.2.0.3 on
-Python 3.8**. Inside the DeepLabCut environment, also install the small
+Python 3.8**. It has also been run with DeepLabCut 2.3.9, which gave the
+same tracking apart from rounding differences in a few frames. Inside the DeepLabCut environment, also install the small
 package the daily scheduler uses:
 
 ```
