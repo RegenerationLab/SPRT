@@ -27,9 +27,51 @@ program on the Arduino is in Stage 1 of the main guide,
 
 1. Read `Build_Guide.pdf`.
 2. Buy the parts in `Parts_List.xlsx`.
-3. Print the parts in `3d_models\stl\`.
-4. Build the conveyor and wire the electronics as the guide shows.
-5. Put the program on the Arduino (main guide, Stage 1).
+3. Order the acrylic panels for the boxes (cut list below).
+4. Print the parts in `3d_models\stl\`.
+5. Build the conveyor and wire the electronics as the guide shows.
+6. Put the program on the Arduino (main guide, Stage 1).
+
+## The box panels to order
+
+The reaching box is not printed. It is made of flat acrylic panels, bought
+cut to size from any supplier of cut-to-order acrylic sheet. Every panel is
+a plain rectangle of 1/4 in (6.35 mm) sheet: there are no holes, slots or
+notches to cut. One box takes eight panels:
+
+| Panel | How many | Size (in) | Size (mm) |
+|---|---|---|---|
+| Side | 3 | 8 x 6 | 203.20 x 152.40 |
+| Rear | 1 | 8 1/4 x 3 1/2 | 209.55 x 88.90 |
+| Bottom | 1 | 6 x 3 1/2 | 152.40 x 88.90 |
+| Right front | 1 | 8 1/4 x 2 5/16 | 209.55 x 58.74 |
+| Left front | 1 | 8 1/4 x 1 | 209.55 x 25.40 |
+| Top | 1 | 3 1/2 x 2 1/4 | 88.90 x 57.15 |
+
+The assembled box is 3 1/2 in wide, 6 1/2 in deep and 8 1/2 in high
+(88.90 x 165.10 x 215.90 mm). How the panels go together:
+
+- **Rear** stands upright at the back, the full width and height of the box.
+- **Bottom** lies flat in front of the rear panel.
+- **The three sides** stand on the bottom panel, against the rear panel,
+  with their 6 in edge running front to back: one at the left edge, one at
+  the right edge, and one as an inner divider 3/4 in (19.05 mm) in from the
+  left edge. This leaves a narrow compartment 1/2 in (12.70 mm) wide on the
+  left and the main chamber, 2 1/4 in (57.15 mm) wide, on the right.
+- **Left front and right front** stand upright at the front, against the
+  front edges of the bottom and side panels. The left front is flush with
+  the left edge of the box. The gap between the two front panels is the
+  reaching slit, about 4.6 mm wide, and its left edge lines up with the
+  chamber face of the divider.
+- **Top** lies on the front and side panels, flush with the front. It
+  covers only the front 2 1/4 in; the rest of the top is open.
+- A small cube of plastic, cut by hand to about 4.6 x 6.35 x 6.35 mm, is
+  pushed into the foot of the slit so that the slit starts at the level of
+  the chamber floor.
+
+These sizes come from `3d_modelsusion360\Box Model v17.f3d`, which shows
+the assembled box. The words engraved on the panels in that model (SIDE,
+REAR and so on) are labels only and do not need to be cut.
 
 ## The parts to print
 
@@ -42,7 +84,7 @@ name itself says; an empty cell means the name carries no note.
 |---|---|---|
 | `Timing Gear Pipe Fitting (Print in HQ).stl` | the fitting that joins the timing gear to the pulley pipe | print in high quality |
 
-### Box
+### Box (the printed add-ons; the box itself is acrylic, see above)
 
 | File | What it is | Note |
 |---|---|---|
