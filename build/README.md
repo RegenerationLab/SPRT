@@ -59,17 +59,25 @@ are section 2 of the build guide):
   with their 6 in edge running front to back: one at the left edge, one at
   the right edge, and one as an inner divider 3/4 in (19.05 mm) in from the
   left edge. This leaves a narrow compartment 1/2 in (12.70 mm) wide on the
-  left and the main chamber, 2 1/4 in (57.15 mm) wide, on the right.
+  left and the main chamber, 2 1/4 in (57.15 mm) wide, on the right. The
+  divider is what restricts the mouse to reaching with one limb; built this
+  way the box restricts reaching to the right limb.
 - **Left front and right front** stand upright at the front, against the
   front edges of the bottom and side panels. The left front is flush with
   the left edge of the box. The gap between the two front panels is the
   reaching slit, about 4.6 mm wide, and its left edge lines up with the
   chamber face of the divider.
-- **Top** lies on the front and side panels, flush with the front. It
-  covers only the front 2 1/4 in; the rest of the top is open.
+- **Top** is not joined to the box. It is a loose cover plate, laid across
+  the top when a mouse jumps instead of doing the task.
+- **For a left-limb box**, build the mirror image: front panels the other
+  way around, the divider 3/4 in from the right edge, and a mirrored print
+  of the camera holder (`Camera Box Mount.stl`).
 - Optional: a small cube of plastic, cut by hand to about
   4.6 x 6.35 x 6.35 mm, can be pushed into the foot of the slit so that the
   slit starts at the level of the chamber floor.
+
+How each printed piece goes onto the box is in section 2 of the build guide,
+with pictures.
 
 These sizes come from `3d_modelsusion360\Box Model v17.f3d`, which shows
 the assembled box. The words engraved on the panels in that model (SIDE,
@@ -90,12 +98,12 @@ name itself says; an empty cell means the name carries no note.
 
 | File | What it is | Note |
 |---|---|---|
-| `Box Stand.stl` | stand for a box; print it as is | |
-| `Box Reference Indicator (print in HQ).stl` | reference indicator for a box | print in high quality |
-| `Backstop (optional).stl` | backstop for a box | optional |
-| `Camera Box Mount.stl` | mount that holds the camera on a box | |
-| `Camera Box Mount Lock.stl` | lock for the camera box mount | |
-| `Camera Box Mount Lock with Backstop Clip.stl` | the same lock with a clip for the backstop | |
+| `Box Stand.stl` | stand that the box sits on | |
+| `Box Reference Indicator (print in HQ).stl` | the reference mark the analysis measures from; goes on the outside of the left front panel, beside the slit | print in high quality |
+| `Backstop (optional).stl` | thin sheet that stands across the chamber and shortens it, to keep the mouse in the camera's view | optional |
+| `Camera Box Mount.stl` | the camera holder; presses onto the tops of the two outer side panels | |
+| `Camera Box Mount Lock.stl` | lock that keeps the camera holder from sliding back | print 2 per box, or 1 if the backstop is used |
+| `Camera Box Mount Lock with Backstop Clip.stl` | the same lock with a clip that holds the backstop | print 1 per box, only if the backstop is used |
 
 ### Trays
 
