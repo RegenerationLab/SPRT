@@ -712,8 +712,8 @@ video.
 - Windows only. The batch code splits folder names on the backslash.
 - The model can be used for analysis but cannot be retrained from this
   repository alone: labeled frames and training data are not included.
-- The model expects the colors of the setup it was trained on: black trays,
-  a red reference print, and mice with dark fur. See
+- The model expects the setup it was trained on: black trays, a red
+  reference print, mice with dark fur, and millet seed as the pellet. See
   [build/README.md](build/README.md).
 - The batch run needs the `folders` line edited by hand first (stage 8).
 - The App runs with qtpy 2.4.3 and PyQt5; the package versions it was first

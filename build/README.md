@@ -134,18 +134,20 @@ Fusion 360.
 |---|---|---|
 | `Electronics Enclosure.stl` | the enclosure for the Arduino and its shield | |
 
-## Colors, if you use the supplied tracking model
+## Colors and pellets, if you use the supplied tracking model
 
 The trained DeepLabCut model in `..\dlc_model\` learned from videos of one
-setup, so it expects that setup's colors:
+setup, so it expects what that setup looked like:
 
 - **Trays: print them in black.**
 - **Reference print: red.** Print it in a reddish color, or paint it red
   (red nail polish works).
 - **Mice: dark fur.**
+- **Pellet: millet seed.** The tray loaders named "Millet Seed" are the
+  ones for it.
 
-With other colors the model may not find the tray, the reference mark or
-the paw reliably.
+With other colors or another pellet the model may not find the tray, the
+reference mark, the pellet or the paw reliably.
 
 ## Print settings
 
