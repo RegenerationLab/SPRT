@@ -9,7 +9,7 @@ with photos. The other files are what the guide refers to.
 
 | File or folder | What it is |
 |---|---|
-| `Build_Guide.pdf` | the build guide: baseboard, pulley, rollers, belt, motor, Arduino shield, electronics enclosure, first power-on |
+| `Build_Guide.pdf` | the build guide: baseboard, pulley, rollers, belt, motor, Arduino shield, electronics enclosure, first power-on, and assembling the reaching box |
 | `Build_Guide.docx` | the same guide as an editable Word file |
 | `Parts_List.xlsx` | the parts to buy: item, quantity, price, size, retailer, catalog number, notes and a link. Items marked `*` are the Arduino electronics. The letters (A) to (E) in front of the bolts, nuts and washers match the hole letters in the guide and in the drilling diagram |
 | `Conveyor_Build_Diagram.png` | the drilling diagram for the baseboard, dimensions in mm, holes lettered A to D |
@@ -29,7 +29,8 @@ program on the Arduino is in Stage 1 of the main guide,
 2. Buy the parts in `Parts_List.xlsx`.
 3. Order the acrylic panels for the boxes (cut list below).
 4. Print the parts in `3d_models\stl\`.
-5. Build the conveyor and wire the electronics as the guide shows.
+5. Build the conveyor, wire the electronics and assemble the boxes as the
+   guide shows.
 6. Put the program on the Arduino (main guide, Stage 1).
 
 ## The box panels to order
@@ -49,7 +50,8 @@ notches to cut. One box takes eight panels:
 | Top | 1 | 3 1/2 x 2 1/4 | 88.90 x 57.15 |
 
 The assembled box is 3 1/2 in wide, 6 1/2 in deep and 8 1/2 in high
-(88.90 x 165.10 x 215.90 mm). How the panels go together:
+(88.90 x 165.10 x 215.90 mm). How the panels go together (the same steps
+are section 2 of the build guide):
 
 - **Rear** stands upright at the back, the full width and height of the box.
 - **Bottom** lies flat in front of the rear panel.

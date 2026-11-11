@@ -236,8 +236,10 @@ means a package is missing: run `python setup_aspa.py --check` and follow the
 [build/README.md](build/README.md) lists every file. Work in this order:
 
 1. Read the build guide, `build\Build_Guide.pdf`. It goes through the
-   conveyor and its electronics step by step, with photos.
-2. Buy the parts in `build\Parts_List.xlsx`.
+   conveyor and its electronics step by step, with photos, and then the
+   assembly of the reaching box.
+2. Buy the parts in `build\Parts_List.xlsx`, and order the acrylic panels
+   for the boxes from the cut list in [build/README.md](build/README.md).
 3. Print the parts in `build\3d_models\stl\` on a 3D printer. The table in
    [build/README.md](build/README.md) says what each file is.
 4. Wire the electronics as the guide shows. The same wiring is drawn in
