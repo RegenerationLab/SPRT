@@ -11,6 +11,7 @@ with photos. The other files are what the guide refers to.
 |---|---|
 | `Build_Guide.pdf` | the build guide: baseboard, pulley, rollers, belt, motor, Arduino shield, electronics enclosure, first power-on, and assembling the reaching box |
 | `Build_Guide.docx` | the same guide as an editable Word file |
+| `Device_Animation.mp4` | a one-minute animation of the finished device: the conveyor, four boxes with their camera holders, and the trays passing the slits. Watch it first to see what you are building |
 | `Parts_List.xlsx` | the parts to buy: item, quantity, price, size, retailer, catalog number, notes and a link. Items marked `*` are the Arduino electronics. The letters (A) to (E) in front of the bolts, nuts and washers match the hole letters in the guide and in the drilling diagram |
 | `Conveyor_Build_Diagram.png` | the drilling diagram for the baseboard, dimensions in mm, holes lettered A to D |
 | `3d_models\stl\` | the files to 3D print, one per part (table below) |
