@@ -104,7 +104,7 @@ name itself says; an empty cell means the name carries no note.
 | `Box Reference Indicator (print in HQ).stl` | the reference mark the analysis measures from; goes on the outside of the left front panel, beside the slit | print in high quality |
 | `Backstop (optional).stl` | thin sheet that stands across the chamber and shortens it, to keep the mouse in the camera's view | optional |
 | `Camera Box Mount.stl` | the camera holder; presses onto the tops of the two outer side panels | |
-| `Camera Box Mount Lock.stl` | lock that keeps the camera holder from sliding back | print 2 per box, or 1 if the backstop is used |
+| `Camera Box Mount Lock.stl` | lock that keeps the camera holder from being moved by accident; it does not need to grip tightly | print 2 per box, or 1 if the backstop is used |
 | `Camera Box Mount Lock with Backstop Clip.stl` | the same lock with a clip that holds the backstop | print 1 per box, only if the backstop is used |
 
 ### Trays

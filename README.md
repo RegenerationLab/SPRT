@@ -303,6 +303,12 @@ What each sketch does in detail is in [docs/REFERENCE.md](docs/REFERENCE.md).
 5. Move each camera until its animal sits inside its own cell of the grid
    picture (`obs\MouseBackground.jpg`, the source named `Alignment Grid`).
    The cropper cuts exactly along that grid.
+6. Make every box look the same. The camera has to be in the identical
+   position on each box (the camera holder and its locks are there to keep
+   it from being moved by accident), and each view has to be set up in OBS
+   Studio so that the box sits in the same place in its cell as in every
+   other cell. The analysis treats all boxes alike, so a view that is
+   shifted or scaled differently gives measurements that do not compare.
 
 **You should see:** a 1920 x 1080 picture, 60 frames per second, with eight
 camera views in four columns and two rows. Under **Settings > Output**, the
