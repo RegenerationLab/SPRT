@@ -1,5 +1,11 @@
 # SPRT - automated single pellet reaching: conveyor, recording and analysis
 
+![Animation of the device: a conveyor carries trays of pellets past the slits of four reaching boxes, each with a camera above it](build/Device_Animation.gif)
+
+*The device in motion (shown at double speed). The full-quality one-minute
+video is [build/Device_Animation.mp4](build/Device_Animation.mp4), and how to
+build it is in [build/](build/).*
+
 This repository holds everything needed to run the automated single pellet
 apparatus (ASPA): the programs for the pellet conveyor, the recording setup,
 and the code that turns overhead videos of mice reaching for pellets into
