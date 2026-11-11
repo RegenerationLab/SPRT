@@ -134,6 +134,19 @@ Fusion 360.
 |---|---|---|
 | `Electronics Enclosure.stl` | the enclosure for the Arduino and its shield | |
 
+## Colors, if you use the supplied tracking model
+
+The trained DeepLabCut model in `..\dlc_model\` learned from videos of one
+setup, so it expects that setup's colors:
+
+- **Trays: print them in black.**
+- **Reference print: red.** Print it in a reddish color, or paint it red
+  (red nail polish works).
+- **Mice: dark fur.**
+
+With other colors the model may not find the tray, the reference mark or
+the paw reliably.
+
 ## Print settings
 
 The guide gives two instructions and no layer height or infill:
