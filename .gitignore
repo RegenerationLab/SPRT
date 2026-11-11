@@ -43,3 +43,4 @@ aspa_setup.json
 
 # the device build materials are tracked, including the parts list
 !build/Parts_List.xlsx
+!build/Device_Animation.mp4
