@@ -58,22 +58,30 @@ video_cropper/
 dlc_runner/
   MSA.py                    scheduled runner: moves new videos in, runs DeepLabCut, moves the results out, every day
   analysis_video.py         the same DeepLabCut call, run once
-dlc_model/                  DeepLabCut project, trimmed to what analysis needs
+dlc_model/                  DeepLabCut project, trimmed to what analysis needs, plus the training and evaluation records
   config.yaml
   dlc-models/iteration-0/MSA - V1Mar3-trainset95shuffle1/
     train/pose_cfg.yaml
     train/snapshot-1030000.data-00000-of-00001   (96 MB)
     train/snapshot-1030000.index
     train/snapshot-1030000.meta
+    train/learning_stats.csv                     training log: iteration, loss, learning rate
     test/pose_cfg.yaml
+  evaluation-results/iteration-0/
+    CombinedEvaluation-results.csv               training iterations and mean error on training and test frames
+    MSA - V1Mar3-trainset95shuffle1/DLC_resnet50_MSA - V1Mar3shuffle1_1030000-results.csv   the same row
+  training-datasets/iteration-0/UnaugmentedDataSet_MSA - V1Mar3/
+    CollectedData_LF.csv                         positions labeled by hand
+    Documentation_data-MSA - V1_95shuffle1.pickle   which frames were for training and which for testing
 reach_analysis/
   1.py                      step 1: finds the pellet in the video images, writes <video>.cvpcsv
   2.py                      step 2: reads csv + cvpcsv, writes <video>.xlsx and the verification files
   ExcelMergeTool.py         combines the per-video .xlsx files of a folder into one table (output.xlsx)
 ```
 
-Not included: labeled frames, training data sets, evaluation results and
-videos other than the one example.
+Not included: the images of the labeled frames, and videos other than the
+one example. How the network was trained and evaluated is in the README,
+"Model training and evaluation".
 
 The network is a ResNet-50, single animal, 9 body parts: Reference, Pellet,
 Pillar, RightHand, Nose, RightEar, LeftEar, LeftFoot, TailBase.

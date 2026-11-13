@@ -720,11 +720,45 @@ video.
 
 ---
 
+## Model training and evaluation
+
+The tracking network in `dlc_model\` was trained with DeepLabCut. The records
+that DeepLabCut wrote while the network was trained and evaluated are in
+this repository, unchanged, at the paths DeepLabCut uses.
+
+| | |
+|---|---|
+| Network | ResNet-50, single animal |
+| Body parts (9) | Reference, Pellet, Pillar, RightHand, Nose, RightEar, LeftEar, LeftFoot, TailBase |
+| Frames used for training | 95% |
+| Frames held out for testing | 5% |
+| Training iterations | 1,030,000 |
+| Mean error on the training frames | 1.92 pixels |
+| Mean error on the held-out test frames | 3.43 pixels |
+| The same, leaving out predictions with a likelihood below 0.6 | 1.92 pixels (training), 3.25 pixels (test) |
+
+The error is the distance between the position the network predicted and
+the position labeled by hand, averaged over all labeled body parts.
+
+| File | What it holds |
+|---|---|
+| `dlc_model\evaluation-results\iteration-0\CombinedEvaluation-results.csv` | the iterations, the training share and the four error values above. The `-results.csv` file in the folder beside it holds the same row. |
+| `dlc_model\training-datasets\iteration-0\UnaugmentedDataSet_MSA - V1Mar3\CollectedData_LF.csv` | the positions labeled by hand: one row per frame, an x and a y column for each body part |
+| `dlc_model\training-datasets\iteration-0\UnaugmentedDataSet_MSA - V1Mar3\Documentation_data-MSA - V1_95shuffle1.pickle` | DeepLabCut's record of which frames were used for training and which were held out for testing |
+| `dlc_model\dlc-models\iteration-0\MSA - V1Mar3-trainset95shuffle1\train\learning_stats.csv` | the training log: iteration, loss and learning rate, one line per 1,000 iterations |
+
+The images of the labeled frames are not included, so the evaluation cannot
+be run again from this repository alone.
+
+---
+
 ## Known limitations
 
 - Windows only. The batch code splits folder names on the backslash.
 - The model can be used for analysis but cannot be retrained from this
-  repository alone: labeled frames and training data are not included.
+  repository alone: the images of the labeled frames are not included.
+  The labeled positions and the evaluation results are (see
+  "Model training and evaluation" above).
 - The model expects the setup it was trained on: black trays, a red
   reference print, mice with dark fur, and millet seed as the pellet. See
   [build/README.md](build/README.md).
@@ -748,7 +782,8 @@ video.
   calls the `tqdm` module as a function).
 - The automatic DeepLabCut runner puts all finished videos into one folder.
   Sorting them into group folders (stage 6) is done by hand.
-- The DeepLabCut project in `dlc_model\` is trimmed to what analysis needs:
+- The DeepLabCut project in `dlc_model\` is trimmed to what analysis needs,
+  plus the records of training and evaluation:
   its list of training videos (`video_sets`) is empty, and `init_weights` in
   `test\pose_cfg.yaml` is a placeholder. DeepLabCut uses the trained network
   in `train\` for analysis and does not need either.
