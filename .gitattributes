@@ -1,0 +1,6 @@
+# The records DeepLabCut wrote when the tracking model was trained and
+# evaluated are kept byte for byte as written (no line-ending conversion),
+# so that they can be compared with the originals.
+dlc_model/evaluation-results/** -text
+dlc_model/training-datasets/** -text
+dlc_model/dlc-models/**/learning_stats.csv -text

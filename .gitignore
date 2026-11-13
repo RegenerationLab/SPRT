@@ -44,3 +44,8 @@ aspa_setup.json
 # the device build materials are tracked, including the parts list
 !build/Parts_List.xlsx
 !build/Device_Animation.mp4
+
+# the tracking model's own evaluation and training records are tracked
+# (they match the per-video patterns above only by their file names)
+!dlc_model/evaluation-results/**/*-results.csv
+!dlc_model/training-datasets/**/*.pickle
